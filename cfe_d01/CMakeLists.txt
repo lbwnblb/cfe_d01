@@ -17,7 +17,12 @@ set(CMAKE_PREFIX_PATH "E:/Qt/6.11.0/msvc2022_64")
 find_package(Qt6 REQUIRED COMPONENTS Widgets)
 
 # 将源代码添加到此项目的可执行文件。
-add_executable(cfe_d01 "cfe_d01.cpp" "cfe_d01.h")
+add_executable(cfe_d01
+    "cfe_d01.cpp"
+    "cfe_d01.h"
+    "MainWindow.cpp"
+    "MainWindow.h"
+)
 
 if (CMAKE_VERSION VERSION_GREATER 3.12)
   set_property(TARGET cfe_d01 PROPERTY CXX_STANDARD 20)
